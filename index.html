@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>午夜书城小说网_都市悬疑小说_深夜追更阅读平台</title>
+<meta name="description" content="午夜书城小说网提供都市悬疑、灵异惊悚与深夜情感等类型小说，每周更新书单与连载章节，适合喜欢夜读与追更的读者浏览。">
+<meta name="keywords" content="都市悬疑小说,灵异惊悚故事,深夜情感阅读,连载小说更新,夜读书单">
+<style>
+:root{
+  --bg:#0d1117;
+  --bg-soft:#161b22;
+  --panel:#1c2330;
+  --panel-2:#222b3a;
+  --line:#2d3748;
+  --text:#e6edf3;
+  --text-dim:#9aa7b8;
+  --text-mute:#6b7a8f;
+  --accent:#7c5cff;
+  --accent-2:#c9a7ff;
+  --gold:#e8b86d;
+  --teal:#3fb6a8;
+  --danger:#e05d5d;
+  --radius-s:6px;
+  --radius-m:10px;
+  --radius-l:16px;
+  --shadow:0 8px 28px rgba(0,0,0,.45);
+  --maxw:1360px;
+  --header-h:112px;
+  --font:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 16px)}
+body{
+  font-family:var(--font);
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(124,92,255,.16), transparent 60%),
+    radial-gradient(900px 500px at 5% 0%, rgba(63,182,168,.10), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶区 ============ */
+.sticky-wrap{
+  position:sticky;top:0;z-index:80;
+  backdrop-filter:blur(14px);
+  background:rgba(13,17,23,.82);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  display:flex;align-items:center;gap:10px;
+  font-size:12.5px;color:var(--text-dim);
+  padding:7px 20px;
+  border-bottom:1px solid rgba(45,55,72,.6);
+  background:linear-gradient(90deg,rgba(124,92,255,.14),rgba(63,182,168,.08));
+  overflow:hidden;white-space:nowrap;
+}
+.notice-bar .dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--gold);flex:0 0 auto;
+  box-shadow:0 0 0 4px rgba(232,184,109,.16);
+}
+.notice-bar b{color:var(--gold);font-weight:600}
+.notice-bar span{overflow:hidden;text-overflow:ellipsis}
+
+header.site-head{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;gap:22px;
+  padding:12px 20px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-logo{
+  width:40px;height:40px;flex:0 0 auto;
+  border-radius:11px;
+  background:linear-gradient(150deg,#2a2140,#141a26);
+  border:1px solid #3a3158;
+  display:grid;place-items:center;
+  box-shadow:0 0 22px rgba(124,92,255,.28);
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-text .cn{font-size:17px;font-weight:700;letter-spacing:.5px}
+.brand-text .en{font-size:9.5px;letter-spacing:2.2px;color:var(--text-mute);text-transform:uppercase}
+.head-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+.head-nav a{
+  font-size:13.5px;color:var(--text-dim);
+  padding:6px 11px;border-radius:var(--radius-s);
+  transition:.18s;white-space:nowrap;
+}
+.head-nav a:hover{color:var(--text);background:var(--panel-2)}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 13px;
+  transition:.2s;
+}
+.search-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(124,92,255,.18)}
+.search-box input{
+  background:transparent;border:0;color:var(--text);
+  font-size:13px;width:150px;outline:none;
+}
+.search-box input::placeholder{color:var(--text-mute)}
+.search-box button{
+  background:var(--accent);color:#fff;border:0;
+  border-radius:999px;padding:5px 13px;font-size:12.5px;
+}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--text-dim);
+  padding:7px 14px;border-radius:999px;font-size:13px;transition:.18s;
+}
+.btn-ghost:hover{color:var(--text);border-color:var(--accent);background:rgba(124,92,255,.1)}
+
+/* ============ 布局 ============ */
+.shell{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:176px minmax(0,1fr) 250px;
+  gap:26px;
+  align-items:start;
+  padding:26px 0 60px;
+}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:var(--radius-l);
+  background:
+    radial-gradient(700px 320px at 88% 10%, rgba(124,92,255,.28), transparent 62%),
+    radial-gradient(520px 300px at 6% 92%, rgba(63,182,168,.18), transparent 60%),
+    linear-gradient(160deg,#171d28,#10151d);
+  padding:38px 36px 34px;
+  margin-bottom:26px;
+  box-shadow:var(--shadow);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-inner{position:relative;z-index:2;max-width:660px}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:1.6px;color:var(--accent-2);
+  border:1px solid rgba(124,92,255,.4);
+  background:rgba(124,92,255,.1);
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,46px);
+  line-height:1.16;letter-spacing:1px;font-weight:800;
+  margin-bottom:14px;
+  background:linear-gradient(94deg,#ffffff,#c9a7ff 65%,#8fe3d7);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:15px;color:var(--text-dim);line-height:1.85;margin-bottom:22px;max-width:600px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn-primary{
+  background:linear-gradient(120deg,var(--accent),#9c7dff);
+  color:#fff;border:0;border-radius:999px;
+  padding:11px 24px;font-size:14px;font-weight:600;
+  box-shadow:0 8px 24px rgba(124,92,255,.35);
+  transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(124,92,255,.45)}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-stats div{font-size:12px;color:var(--text-mute)}
+.hero-stats strong{display:block;font-size:20px;color:var(--text);font-weight:700;font-family:var(--font)}
+.hero-visual{
+  position:absolute;right:-10px;bottom:-30px;width:330px;height:280px;
+  opacity:.9;z-index:1;pointer-events:none;
+}
+
+/* ============ 左频道栏 ============ */
+.side-left{position:sticky;top:calc(var(--header-h) + 16px)}
+.panel{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius-m);
+  padding:16px;
+  margin-bottom:18px;
+}
+.panel-title{
+  font-size:12px;letter-spacing:1.8px;color:var(--text-mute);
+  text-transform:uppercase;margin-bottom:12px;font-weight:600;
+}
+.ch-list{display:flex;flex-direction:column;gap:2px}
+.ch-list a{
+  display:flex;align-items:center;gap:9px;
+  padding:8px 10px;border-radius:var(--radius-s);
+  font-size:13.5px;color:var(--text-dim);transition:.16s;
+}
+.ch-list a:hover{background:var(--panel-2);color:var(--text)}
+.ch-list a .ico{
+  width:6px;height:6px;border-radius:2px;flex:0 0 auto;
+  background:var(--accent);opacity:.75;
+}
+.ch-list a:nth-child(3n) .ico{background:var(--teal)}
+.ch-list a:nth-child(3n+2) .ico{background:var(--gold)}
+.ch-list a .cnt{margin-left:auto;font-size:11px;color:var(--text-mute)}
+
+/* ============ 主内容 ============ */
+.main-col{min-width:0}
+.section{margin-bottom:38px;scroll-margin-top:calc(var(--header-h) + 16px)}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:16px;margin-bottom:16px;flex-wrap:wrap;
+}
+.sec-head h2{
+  font-size:20px;font-weight:700;letter-spacing:.5px;
+  display:flex;align-items:center;gap:10px;
+}
+.sec-head h2::before{
+  content:"";width:4px;height:19px;border-radius:2px;
+  background:linear-gradient(var(--accent),var(--teal));
+}
+.sec-head .more{font-size:12.5px;color:var(--text-mute)}
+.sec-head .more:hover{color:var(--accent-2)}
+.sec-desc{font-size:13px;color:var(--text-mute);margin-bottom:16px}
+
+/* 概览正文 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);padding:22px 24px;
+  font-size:14.5px;color:var(--text-dim);line-height:1.95;
+}
+.overview p + p{margin-top:12px}
+.overview strong{color:var(--text);font-weight:600}
+
+/* 卡片网格 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+  gap:16px;
+}
+.book-card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:.22s;
+}
+.book-card:hover{transform:translateY(-3px);border-color:#3d4a63;box-shadow:var(--shadow)}
+.book-card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0a0e14}
+.book-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.book-card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:9px;left:9px;
+  font-size:11px;padding:2px 9px;border-radius:999px;
+  background:rgba(13,17,23,.82);border:1px solid var(--line);
+  color:var(--accent-2);backdrop-filter:blur(6px);
+}
+.book-card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+.book-card h3{font-size:14.5px;font-weight:700;line-height:1.45}
+.book-card .tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{
+  font-size:11px;color:var(--text-mute);
+  border:1px solid var(--line);border-radius:4px;
+  padding:1px 7px;background:var(--panel-2);
+}
+.book-card .desc{font-size:12.5px;color:var(--text-dim);line-height:1.65;flex:1}
+.book-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:11.5px;color:var(--text-mute);border-top:1px solid var(--line);
+  padding-top:9px;margin-top:2px;
+}
+.book-meta .hot{color:var(--gold)}
+
+/* 更新列表 */
+.upd-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden}
+.upd-item{
+  display:flex;gap:14px;align-items:center;
+  padding:12px 18px;border-bottom:1px solid rgba(45,55,72,.55);
+  transition:.16s;
+}
+.upd-item:last-child{border-bottom:0}
+.upd-item:hover{background:var(--panel-2)}
+.upd-item .idx{
+  flex:0 0 auto;width:22px;height:22px;border-radius:5px;
+  display:grid;place-items:center;font-size:11px;font-weight:700;
+  background:var(--panel-2);color:var(--text-mute);
+}
+.upd-item:nth-child(-n+3) .idx{background:rgba(124,92,255,.18);color:var(--accent-2)}
+.upd-item .name{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+.upd-item .sum{font-size:12.5px;color:var(--text-dim);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.upd-item .time{font-size:11.5px;color:var(--text-mute);flex:0 0 auto}
+.upd-item .cat{
+  font-size:11px;color:var(--teal);border:1px solid rgba(63,182,168,.3);
+  border-radius:4px;padding:1px 7px;flex:0 0 auto;
+}
+
+/* 分类筛选 */
+.filter-bar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:16px}
+.filter-btn{
+  border:1px solid var(--line);background:var(--panel);
+  color:var(--text-dim);font-size:12.5px;
+  padding:6px 15px;border-radius:999px;transition:.18s;
+}
+.filter-btn:hover{color:var(--text);border-color:var(--accent)}
+.filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);padding:15px 14px;
+  display:flex;flex-direction:column;gap:5px;transition:.2s;
+}
+.cat-item:hover{border-color:var(--accent);background:var(--panel-2);transform:translateY(-2px)}
+.cat-item .cname{font-size:14px;font-weight:600}
+.cat-item .cnum{font-size:11.5px;color:var(--text-mute)}
+.cat-item .cdesc{font-size:12px;color:var(--text-dim);line-height:1.55}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);padding:24px 26px;
+}
+.deep h3{
+  font-size:16px;font-weight:700;margin:22px 0 9px;
+  padding-left:11px;border-left:3px solid var(--accent);
+  line-height:1.4;
+}
+.deep h3:first-child{margin-top:0}
+.deep p{font-size:14px;color:var(--text-dim);line-height:1.95;margin-bottom:10px}
+.deep ul{margin:8px 0 14px;padding-left:2px}
+.deep li{
+  font-size:13.5px;color:var(--text-dim);line-height:1.8;
+  padding-left:18px;position:relative;margin-bottom:5px;
+}
+.deep li::before{
+  content:"";position:absolute;left:2px;top:11px;
+  width:5px;height:5px;border-radius:50%;background:var(--teal);
+}
+.deep strong{color:var(--text);font-weight:600}
+
+/* 阅读指南步骤 */
+.steps{display:flex;flex-direction:column;gap:13px}
+.step{
+  display:flex;gap:16px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:16px 18px;
+}
+.step .no{
+  flex:0 0 auto;width:34px;height:34px;border-radius:9px;
+  display:grid;place-items:center;font-weight:800;font-size:15px;
+  background:linear-gradient(140deg,rgba(124,92,255,.26),rgba(63,182,168,.18));
+  color:var(--accent-2);border:1px solid rgba(124,92,255,.35);
+}
+.step .st-body h4{font-size:14px;font-weight:600;margin-bottom:4px}
+.step .st-body p{font-size:13px;color:var(--text-dim);line-height:1.75}
+
+/* FAQ */
+.faq-wrap{display:flex;flex-direction:column;gap:10px}
+details.faq{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);overflow:hidden;transition:.18s;
+}
+details.faq[open]{border-color:rgba(124,92,255,.5)}
+details.faq summary{
+  list-style:none;cursor:pointer;
+  padding:14px 18px;font-size:14px;font-weight:600;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";color:var(--accent-2);font-size:19px;font-weight:400;
+  line-height:1;transition:.2s;flex:0 0 auto;
+}
+details.faq[open] summary::after{content:"−"}
+details.faq .faq-ans{
+  padding:0 18px 16px;font-size:13.5px;color:var(--text-dim);line-height:1.85;
+}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:13px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);padding:14px 16px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.comment .who{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;font-size:11.5px;font-weight:700;color:#fff;
+}
+.comment .nick{font-size:13px;font-weight:600}
+.comment .stamp{font-size:11px;color:var(--text-mute);margin-left:auto}
+.comment p{font-size:12.5px;color:var(--text-dim);line-height:1.75}
+.comment .cbook{font-size:11.5px;color:var(--teal)}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:flex;gap:15px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:13px;transition:.18s;
+}
+.news-item:hover{border-color:#3d4a63;background:var(--panel-2)}
+.news-item img{
+  width:118px;height:80px;border-radius:var(--radius-s);
+  object-fit:cover;flex:0 0 auto;
+}
+.news-item .n-body{min-width:0;display:flex;flex-direction:column;gap:4px}
+.news-item h4{font-size:14px;font-weight:600;line-height:1.5}
+.news-item .n-meta{font-size:11px;color:var(--text-mute)}
+.news-item .n-sum{font-size:12.5px;color:var(--text-dim);line-height:1.6;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* 相关推荐 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{
+  font-size:12.5px;color:var(--text-dim);
+  border:1px solid var(--line);background:var(--panel);
+  padding:6px 13px;border-radius:999px;transition:.18s;
+}
+.tag-index a:hover{color:var(--accent-2);border-color:var(--accent);background:rgba(124,92,255,.1)}
+
+/* 榜单 */
+.rank-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden}
+.rank-row{
+  display:flex;align-items:center;gap:13px;
+  padding:11px 16px;border-bottom:1px solid rgba(45,55,72,.55);
+}
+.rank-row:last-child{border-bottom:0}
+.rank-row .rn{
+  width:22px;font-size:13px;font-weight:800;color:var(--text-mute);flex:0 0 auto;text-align:center;
+}
+.rank-row:nth-child(1) .rn{color:var(--gold)}
+.rank-row:nth-child(2) .rn{color:#c7d2e0}
+.rank-row:nth-child(3) .rn{color:#c08a5c}
+.rank-row .rt{font-size:13.5px;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-row .rv{font-size:11.5px;color:var(--text-mute);flex:0 0 auto}
+
+/* ============ 右栏 ============ */
+.side-right{position:sticky;top:calc(var(--header-h) + 16px)}
+.hot-list{display:flex;flex-direction:column;gap:3px}
+.hot-list a{
+  display:flex;gap:10px;align-items:baseline;
+  padding:7px 8px;border-radius:var(--radius-s);font-size:13px;
+  color:var(--text-dim);transition:.16s;
+}
+.hot-list a:hover{background:var(--panel-2);color:var(--text)}
+.hot-list .n{
+  font-size:11px;font-weight:800;color:var(--text-mute);flex:0 0 16px;
+}
+.hot-list a:nth-child(-n+3) .n{color:var(--accent-2)}
+.timeline{border-left:2px solid var(--line);padding-left:15px;display:flex;flex-direction:column;gap:14px}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-21px;top:6px;
+  width:8px;height:8px;border-radius:50%;
+  background:var(--accent);border:2px solid var(--bg);
+}
+.tl-item .t-date{font-size:11px;color:var(--text-mute);letter-spacing:.5px}
+.tl-item .t-txt{font-size:12.5px;color:var(--text-dim);line-height:1.6}
+.quote-card{
+  background:linear-gradient(150deg,rgba(124,92,255,.15),rgba(63,182,168,.07));
+  border:1px solid rgba(124,92,255,.3);
+  border-radius:var(--radius-m);padding:16px;
+  font-size:12.5px;color:var(--text-dim);line-height:1.8;
+}
+.quote-card b{display:block;color:var(--accent-2);font-size:12px;margin-bottom:7px;letter-spacing:1px}
+
+/* ============ 页尾 ============ */
+footer.site-foot{
+  border-top:1px solid var(--line);
+  background:linear-gradient(180deg,#0f141b,#0b0f14);
+  padding:44px 0 26px;margin-top:20px;
+}
+.foot-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;
+}
+.foot-brand .fb-logo{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-brand p{font-size:12.5px;color:var(--text-mute);line-height:1.8;max-width:280px}
+.foot-col h5{font-size:12px;letter-spacing:1.6px;color:var(--text-mute);margin-bottom:12px;text-transform:uppercase}
+.foot-col a{display:block;font-size:12.5px;color:var(--text-dim);padding:4px 0;transition:.16s}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{
+  max-width:var(--maxw);margin:30px auto 0;padding:16px 20px 0;
+  border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:11.5px;color:var(--text-mute);
+}
+
+/* ============ 无结果 ============ */
+.no-result{
+  display:none;padding:26px;text-align:center;
+  background:var(--panel);border:1px dashed var(--line);
+  border-radius:var(--radius-m);color:var(--text-mute);font-size:13.5px;
+}
+.no-result.show{display:block}
+
+/* ============ 响应式 ============ */
+@media (max-width:1120px){
+  .layout{grid-template-columns:minmax(0,1fr) 250px}
+  .side-left{display:none}
+  .head-nav{display:none}
+}
+@media (max-width:960px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .side-right{position:static}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--header-h:104px}
+  .shell{padding:0 14px}
+  .layout{padding:18px 0 40px;gap:22px}
+  header.site-head{flex-wrap:wrap;gap:12px;padding:10px 14px}
+  .head-actions{width:100%;margin-left:0}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .hero{padding:26px 20px 24px;border-radius:var(--radius-m)}
+  .hero-visual{display:none}
+  .hero-stats{gap:16px}
+  .upd-item{flex-wrap:wrap;gap:6px 12px}
+  .upd-item .sum{white-space:normal;flex-basis:100%;order:4}
+  .upd-item .name{max-width:calc(100% - 40px)}
+  .news-item img{width:92px;height:66px}
+  .foot-inner{grid-template-columns:1fr;gap:24px}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .comment-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .cat-grid{grid-template-columns:1fr}
+  .hero h1{font-size:27px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ 吸顶公告 + 页头 ============ -->
+<div class="sticky-wrap">
+  <div class="notice-bar" role="status">
+    <span class="dot" aria-hidden="true"></span>
+    <span><b>本周新增 14 部连载</b> · 《雾港来信》第 23 章已更新 · 深夜书单「冬夜悬疑特辑」上线 · 新书《第七码头的守夜人》开放预约</span>
+  </div>
+  <header class="site-head">
+    <a class="brand" href="#top" aria-label="午夜书城小说网 首页">
+      <span class="brand-logo" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13Z" fill="#c9a7ff"/>
+          <path d="M13 4h5.5C19.3 4 20 4.7 20 5.5v13c0 .8-.7 1.5-1.5 1.5H13V4Z" fill="#7c5cff" opacity=".85"/>
+          <circle cx="16.5" cy="8" r="1.3" fill="#ffd98a"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="cn">午夜书城小说网</span>
+        <span class="en">Midnight Bookstore</span>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="主导航">
+      <a href="#featured">精选书单</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类浏览</a>
+      <a href="#deep">类型解析</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">读者评论</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search-box">
+        <input id="siteSearch" type="search" placeholder="搜索书名 / 类型" aria-label="站内搜索书名或类型">
+        <button id="searchBtn" type="button">查找</button>
+      </div>
+      <button class="btn-ghost" type="button">书架</button>
+    </div>
+  </header>
+</div>
+
+<div class="shell" id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <span class="hero-kicker">深夜阅读 · 每周书单 · 连载追更</span>
+      <h1 id="hero-title">午夜书城小说网</h1>
+      <p class="lead">专注都市悬疑、灵异惊悚与深夜情感题材的中文小说阅读站。收录 1.2 万部连载与完结作品，按「悬念强度 / 氛围浓度 / 情感线」三层维度精选，适合习惯夜里追更、偏爱强情节与氛围感的读者。</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#featured">浏览本周书单</a>
+        <a class="btn-ghost" href="#updates">查看最新更新</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div><strong>12,480</strong>部在架作品</div>
+      <div><strong>23</strong>个题材分类</div>
+      <div><strong>日更</strong>连载章节</div>
+      <div><strong>4.7 / 5</strong>读者平均评分</div>
+    </div>
+    <svg class="hero-visual" viewBox="0 0 330 280" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#7c5cff" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#3fb6a8" stop-opacity=".2"/>
+        </linearGradient>
+      </defs>
+      <circle cx="250" cy="80" r="92" fill="url(#hg1)" opacity=".35"/>
+      <circle cx="250" cy="80" r="62" fill="none" stroke="#c9a7ff" stroke-opacity=".3"/>
+      <rect x="120" y="120" width="150" height="18" rx="9" fill="#2d3748"/>
+      <rect x="140" y="150" width="110" height="14" rx="7" fill="#2d3748" opacity=".8"/>
+      <rect x="160" y="180" width="90" height="12" rx="6" fill="#2d3748" opacity=".6"/>
+      <path d="M60 200 L110 160 L160 200 L210 150" stroke="#e8b86d" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+      <circle cx="210" cy="150" r="4" fill="#e8b86d"/>
+      <path d="M40 240 h260" stroke="#2d3748" stroke-width="1.5" stroke-dasharray="4 6"/>
+    </svg>
+  </section>
+
+  <!-- ============ 三栏布局 ============ -->
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side-left" aria-label="频道导航">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <nav class="ch-list">
+          <a href="#categories"><span class="ico"></span>都市悬疑<span class="cnt">2,140</span></a>
+          <a href="#categories"><span class="ico"></span>灵异惊悚<span class="cnt">1,860</span></a>
+          <a href="#categories"><span class="ico"></span>深夜情感<span class="cnt">1,530</span></a>
+          <a href="#categories"><span class="ico"></span>刑侦推理<span class="cnt">1,270</span></a>
+          <a href="#categories"><span class="ico"></span>民俗怪谈<span class="cnt">980</span></a>
+          <a href="#categories"><span class="ico"></span>末日废土<span class="cnt">760</span></a>
+          <a href="#categories"><span class="ico"></span>档案馆奇谭<span class="cnt">640</span></a>
+          <a href="#categories"><span class="ico"></span>短篇夜读<span class="cnt">1,120</span></a>
+          <a href="#categories"><span class="ico"></span>罪案手记<span class="cnt">530</span></a>
+          <a href="#categories"><span class="ico"></span>城市异闻<span class="cnt">870</span></a>
+        </nav>
+      </div>
+      <div class="panel">
+        <div class="panel-title">更新节奏</div>
+        <p style="font-size:12.5px;color:var(--text-dim);line-height:1.8">
+          日更作品集中在 <b style="color:var(--accent-2)">21:00—01:00</b> 发布；周更作品多在 <b style="color:var(--accent-2)">周五、周六</b> 更新章节。完结作品支持整本顺序阅读。
+        </p>
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="main-col">
+
+      <!-- 1. 主题领域概览 -->
+      <section class="section" id="overview" aria-labelledby="ov-title">
+        <div class="sec-head">
+          <h2 id="ov-title">午夜书城小说网：深夜向小说都在写什么</h2>
+        </div>
+        <div class="overview">
+          <p><strong>午夜书城小说网</strong>的内容核心是“夜间阅读体验”。与白天向的轻松网文不同，这里更强调三种方向：<strong>强悬念的都市悬疑</strong>，以案件、失踪、身份谜团推动；<strong>氛围优先的灵异惊悚</strong>，靠场景、声音与民俗细节制造压迫感；以及<strong>深夜情感叙事</strong>，写失眠、独居、旧关系与城市孤独。</p>
+          <p>当前站内值得关注的具体方向包括：以“档案馆”为框架的单元故事，如《雾港来信》《第七码头的守夜人》；以城市街区为舞台的系列异闻，如《旧城区 17 号》《末班地铁之后》；以及近年升温的“民俗怪谈 + 刑侦”混合类型，如《河灯引》《夜行调查组》。这些作品普遍在 20 章后进入主线，适合一次性追读。</p>
+          <p>如果你习惯在睡前读一到两章，短篇夜读与单元剧结构更合适；如果偏好长线悬念，则优先选择标注“主线连载”“周更三章”的作品。站内每周更新的「冬夜悬疑特辑」与「城市异闻书单」是两条最直接的入口。</p>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="section" id="featured" aria-labelledby="ft-title">
+        <div class="sec-head">
+          <h2 id="ft-title">本周精选书单</h2>
+          <a class="more" href="#updates">全部更新 ›</a>
+        </div>
+        <p class="sec-desc">按悬念强度、氛围浓度与完成度挑选，共 8 部，覆盖都市悬疑、灵异惊悚与深夜情感。</p>
+        <div class="card-grid" id="featuredGrid">
+
+          <article class="book-card" data-cat="都市悬疑" data-title="雾港来信">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/wugang-laixin01/400/300" width="400" height="300" loading="lazy" alt="雾港来信小说封面：雨夜港口与灯塔">
+              <span class="badge">都市悬疑</span>
+            </div>
+            <div class="body">
+              <h3>雾港来信</h3>
+              <div class="tags"><span class="tag">失踪案</span><span class="tag">双线叙事</span><span class="tag">港口小镇</span></div>
+              <p class="desc">港口邮局每年冬天都会收到无人认领的信件，而收信人十年前已失踪。双线交替推进，慢热但后劲足。</p>
+              <div class="book-meta"><span>更新至 23 章</span><span class="hot">热度 9,240</span></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-cat="灵异惊悚" data-title="第七码头的守夜人">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/diqi-matou02/400/300" width="400" height="300" loading="lazy" alt="第七码头的守夜人小说封面：深夜码头与雾">
+              <span class="badge">灵异惊悚</span>
+            </div>
+            <div class="body">
+              <h3>第七码头的守夜人</h3>
+              <div class="tags"><span class="tag">民俗怪谈</span><span class="tag">单元剧</span><span class="tag">夜班</span></div>
+              <p class="desc">守夜人以码头为界，记录每一艘不该靠岸的船。单元故事独立成篇，主线藏在每章末尾的一行日志里。</p>
+              <div class="book-meta"><span>更新至 41 章</span><span class="hot">热度 8,770</span></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-cat="刑侦推理" data-title="夜行调查组">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yexing-diaocha03/400/300" width="400" height="300" loading="lazy" alt="夜行调查组小说封面：夜间勘察现场">
+              <span class="badge">刑侦推理</span>
+            </div>
+            <div class="body">
+              <h3>夜行调查组</h3>
+              <div class="tags"><span class="tag">罪案手记</span><span class="tag">群像</span><span class="tag">取证细节</span></div>
+              <p class="desc">专办夜间案件的调查组，从现场痕迹倒推时间线。推理过程扎实，对物证与笔录的描写有真实感。</p>
+              <div class="book-meta"><span>更新至 66 章</span><span class="hot">热度 8,120</span></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-cat="深夜情感" data-title="末班地铁之后">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/moban-ditie04/400/300" width="400" height="300" loading="lazy" alt="末班地铁之后小说封面：深夜地铁站台">
+              <span class="badge">深夜情感</span>
+            </div>
+            <div class="body">
+              <h3>末班地铁之后</h3>
+              <div class="tags"><span class="tag">城市孤独</span><span class="tag">短篇集</span><span class="tag">通勤</span></div>
+              <p class="desc">十二个发生在末班车后的故事，主角都是刚下班的普通人。文字克制，情绪留在结尾一句。</p>
+              <div class="book-meta"><span>完结 · 12 篇</span><span class="hot">评分 9.1</span></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-cat="民俗怪谈" data-title="河灯引">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/hedeng-yin05/400/300" width="400" height="300" loading="lazy" alt="河灯引小说封面：河面漂浮的灯">
+              <span class="badge">民俗怪谈</span>
+            </div>
+            <div class="body">
+              <h3>河灯引</h3>
+              <div class="tags"><span class="tag">水乡设定</span><span class="tag">禁忌规则</span><span class="tag">考据向</span></div>
+              <p class="desc">以放河灯的地方规矩为骨架，每盏灯对应一条禁忌。规则清晰，破局方式讲逻辑而非巧合。</p>
+              <div class="book-meta"><span>更新至 37 章</span><span class="hot">热度 7,650</span></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-cat="城市异闻" data-title="旧城区 17 号">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/jiuchengqu17/400/300" width="400" height="300" loading="lazy" alt="旧城区17号小说封面：老楼走廊灯光">
+              <span class="badge">城市异闻</span>
+            </div>
+            <div class="body">
+              <h3>旧城区 17 号</h3>
+              <div class="tags"><span class="tag">老楼</span><span class="tag">邻里</span><span class="tag">线索拼图</span></div>
+              <p class="desc">一栋待拆迁的老楼，七户人家的秘密互相咬合。每章换一个住户视角，拼出整栋楼的旧事。</p>
+              <div class="book-meta"><span>更新至 29 章</span><span class="hot">热度 7,310</span></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-cat="档案馆奇谭" data-title="深夜档案馆：未编号卷宗">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/shenye-dangan06/400/300" width="400" height="300" loading="lazy" alt="深夜档案馆未编号卷宗封面：档案架与台灯">
+              <span class="badge">档案馆奇谭</span>
+            </div>
+            <div class="body">
+              <h3>深夜档案馆：未编号卷宗</h3>
+              <div class="tags"><span class="tag">单元故事</span><span class="tag">档案体</span><span class="tag">冷静叙述</span></div>
+              <p class="desc">以档案抄录的形式讲述无法归档的事件。每篇附一份“记录说明”，语气冷静反而更显诡异。</p>
+              <div class="book-meta"><span>更新至 18 卷</span><span class="hot">评分 8.8</span></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-cat="末日废土" data-title="最后一盏路灯">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/zuihou-ludeng07/400/300" width="400" height="300" loading="lazy" alt="最后一盏路灯小说封面：废土城市与孤灯">
+              <span class="badge">末日废土</span>
+            </div>
+            <div class="body">
+              <h3>最后一盏路灯</h3>
+              <div class="tags"><span class="tag">停电世界</span><span class="tag">公路叙事</span><span class="tag">生存</span></div>
+              <p class="desc">全域停电后的第七年，主角沿着还亮着的路灯寻找供电站。设定干净，节奏偏快，适合周末通读。</p>
+              <div class="book-meta"><span>更新至 52 章</span><span class="hot">热度 6,980</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="no-result" id="noResult">没有找到匹配的作品，换个书名或类型词试试，例如「悬疑」「守夜人」。</div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="section" id="updates" aria-labelledby="up-title">
+        <div class="sec-head">
+          <h2 id="up-title">最新更新 · 今日章节</h2>
+          <span class="more">共 10 条</span>
+        </div>
+        <ul class="upd-list">
+          <li class="upd-item"><span class="idx">01</span><span class="name">雾港来信</span><span class="cat">都市悬疑</span><span class="sum">第 23 章「第二封无名信」上线，收信人身份出现矛盾</span><span class="time">21:40</span></li>
+          <li class="upd-item"><span class="idx">02</span><span class="name">第七码头的守夜人</span><span class="cat">灵异惊悚</span><span class="sum">第 41 章更新，守夜日志首次出现“倒着写”的一行</span><span class="time">22:15</span></li>
+          <li class="upd-item"><span class="idx">03</span><span class="name">夜行调查组</span><span class="cat">刑侦推理</span><span class="sum">第 66 章「凌晨三点的监控盲区」发布，物证链补全</span><span class="time">23:02</span></li>
+          <li class="upd-item"><span class="idx">04</span><span class="name">河灯引</span><span class="cat">民俗怪谈</span><span class="sum">第 37 章更新，第三条禁忌被提前触发</span><span class="time">23:30</span></li>
+          <li class="upd-item"><span class="idx">05</span><span class="name">旧城区 17 号</span><span class="cat">城市异闻</span><span class="sum">第 29 章切换至 402 住户视角，停电夜旧事重提</span><span class="time">00:12</span></li>
+          <li class="upd-item"><span class="idx">06</span><span class="name">深夜档案馆：未编号卷宗</span><span class="cat">档案馆奇谭</span><span class="sum">第 18 卷「三月十七日的录音」解封</span><span class="time">00:48</span></li>
+          <li class="upd-item"><span class="idx">07</span><span class="name">最后一盏路灯</span><span class="cat">末日废土</span><span class="sum">第 52 章更新，主角抵达第二座供电站</span><span class="time">01:20</span></li>
+          <li class="upd-item"><span class="idx">08</span><span class="name">末班地铁之后</span><span class="cat">深夜情感</span><span class="sum">新增番外「换乘通道的第七分钟」</span><span class="time">昨日</span></li>
+          <li class="upd-item"><span class="idx">09</span><span class="name">城市失眠者手记</span><span class="cat">短篇夜读</span><span class="sum">新篇「凌晨四点的便利店」上线，约 6,000 字</span><span class="time">昨日</span></li>
+          <li class="upd-item"><span class="idx">10</span><span class="name">夜巡人档案</span><span class="cat">罪案手记</span><span class="sum">第 12 案「雨夜连环报警」结案篇发布</span><span class="time">昨日</span></li>
+        </ul>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="section" id="categories" aria-labelledby="cat-title">
+        <div class="sec-head">
+          <h2 id="cat-title">分类浏览</h2>
+          <span class="more">8 个主要类型</span>
+        </div>
+        <div class="filter-bar" role="group" aria-label="按类型筛选书单">
+          <button class="filter-btn active" data-filter="all" type="button">全部</button>
+          <button class="filter-btn" data-filter="都市悬疑" type="button">都市悬疑</button>
+          <button class="filter-btn" data-filter="灵异惊悚" type="button">灵异惊悚</button>
+          <button class="filter-btn" data-filter="刑侦推理" type="button">刑侦推理</button>
+          <button class="filter-btn" data-filter="深夜情感" type="button">深夜情感</button>
+          <button class="filter-btn" data-filter="民俗怪谈" type="button">民俗怪谈</button>
+          <button class="filter-btn" data-filter="城市异闻" type="button">城市异闻</button>
+          <button class="filter-btn" data-filter="末日废土" type="button">末日废土</button>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><span class="cname">都市悬疑</span><span class="cnum">2,140 部</span><span class="cdesc">失踪、身份谜团、双线叙事</span></a>
+          <a class="cat-item" href="#featured"><span class="cname">灵异惊悚</span><span class="cnum">1,860 部</span><span class="cdesc">氛围优先、夜班与禁忌</span></a>
+          <a class="cat-item" href="#featured"><span class="cname">刑侦推理</span><span class="cnum">1,270 部</span><span class="cdesc">物证链、时间线、群像办案</span></a>
+          <a class="cat-item" href="#featured"><span class="cname">深夜情感</span><span class="cnum">1,530 部</span><span class="cdesc">城市孤独、旧关系、短篇集</span></a>
+          <a class="cat-item" href="#featured"><span class="cname">民俗怪谈</span><span class="cnum">980 部</span><span class="cdesc">地方规矩、禁忌规则、考据</span></a>
+          <a class="cat-item" href="#featured"><span class="cname">城市异闻</span><span class="cnum">870 部</span><span class="cdesc">老楼、街区、邻里秘密</span></a>
+          <a class="cat-item" href="#featured"><span class="cname">末日废土</span><span class="cnum">760 部</span><span class="cdesc">停电世界、公路叙事、生存</span></a>
+          <a class="cat-item" href="#featured"><span class="cname">档案馆奇谭</span><span class="cnum">640 部</span><span class="cdesc">档案体、单元故事、冷静叙述</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="section" id="deep" aria-labelledby="deep-title">
+        <div class="sec-head">
+          <h2 id="deep-title">深度解析：深夜向小说的类型差异与阅读门槛</h2>
+        </div>
+        <div class="deep">
+          <h3>都市悬疑与刑侦推理：一个靠信息差，一个靠证据链</h3>
+          <p>两者都写案件，但阅读体验完全不同。<strong>都市悬疑</strong>的核心是信息差——读者与主角掌握的信息不对等，比如《雾港来信》里那封无人认领的信，读者比主角更早察觉收信人身份矛盾。<strong>刑侦推理</strong>则强调证据链闭合，像《夜行调查组》每章都要交代现场痕迹、笔录与时间线，读者可以跟着推。</p>
+          <ul>
+            <li>想看“猜不透”的，优先都市悬疑，尤其是双线叙事结构。</li>
+            <li>想看“推得出”的，选刑侦推理，注意作品是否标注“取证细节”。</li>
+            <li>两者混合的作品往往前 20 章偏悬疑、后段转为取证，节奏会变。</li>
+          </ul>
+
+          <h3>灵异惊悚与民俗怪谈：氛围浓度 vs 规则清晰度</h3>
+          <p><strong>灵异惊悚</strong>以氛围浓度取胜，《第七码头的守夜人》把守夜日志作为固定结构，每章末尾一行日志就是线索。<strong>民俗怪谈</strong>则更看重规则清晰度，《河灯引》里每盏灯对应一条禁忌，破局必须讲逻辑，不能靠巧合收尾。</p>
+          <p>判断一部民俗怪谈是否值得读，可以看它是否在前三章就把“禁忌规则”说清楚。规则含糊的作品，中后期容易靠新设定救场。</p>
+
+          <h3>深夜情感与短篇夜读：完成度比长度更重要</h3>
+          <p>情感向作品的评价标准与悬疑差别很大。它不追求反转，而看情绪落点是否准确。《末班地铁之后》十二个短篇都用结尾一句收情绪，篇幅短、完成度高。这类作品更适合睡前读一到两篇，而不是连续追更。</p>
+          <ul>
+            <li>短篇集优先看篇目数量与是否完结，避免中途断更。</li>
+            <li>单元剧结构适合碎片时间，主线连载适合整块时间。</li>
+            <li>标注“考据向”“档案体”的作品通常叙述更冷静，情绪浓度低但可信度高。</li>
+          </ul>
+
+          <h3>怎么判断一部作品值不值得投入时间</h3>
+          <p>三个维度最直接：<strong>前五章是否建立明确悬念</strong>、<strong>更新节奏是否稳定</strong>、<strong>主线与单元的比例是否合口味</strong>。站内作品页会标注更新频率与主线占比，优先选“周更三章以上”或“已完结”的作品，能显著降低追更中断的风险。</p>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 / 消费路径 -->
+      <section class="section" id="guide" aria-labelledby="guide-title">
+        <div class="sec-head">
+          <h2 id="guide-title">阅读路径：按顺序选，少走弯路</h2>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="no">1</span><div class="st-body"><h4>先定阅读时段</h4><p>只有睡前 20 分钟，优先短篇夜读或单元剧，如《深夜档案馆：未编号卷宗》；有整块时间，再选主线连载，如《雾港来信》。</p></div></div>
+          <div class="step"><span class="no">2</span><div class="st-body"><h4>再定情绪目标</h4><p>想被“吓一下”选灵异惊悚与民俗怪谈；想“动脑”选刑侦推理；想“安静一下”选深夜情感。</p></div></div>
+          <div class="step"><span class="no">3</span><div class="st-body"><h4>看前五章是否立住悬念</h4><p>前五章能交代清楚核心谜面与主角动机的作品，中后期塌陷概率更低。反之若五章后仍在铺设定，慎入。</p></div></div>
+          <div class="step"><span class="no">4</span><div class="st-body"><h4>比较同类作品的主线占比</h4><p>同为都市悬疑，主线占比 70% 以上的更紧凑；单元占比高的更适合碎片阅读。站内作品卡已标注更新章数与热度，可作初筛。</p></div></div>
+          <div class="step"><span class="no">5</span><div class="st-body"><h4>把完结作品当“安全区”</h4><p>不想追更就选完结作品，如《末班地铁之后》《夜巡人档案》。完结作品通常能一次读完，情绪连贯。</p></div></div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="sec-head">
+          <h2 id="faq-title">常见问答</h2>
+        </div>
+        <div class="faq-wrap">
+          <details class="faq" open>
+            <summary>都市悬疑小说一般多久更新一次？</summary>
+            <div class="faq-ans">站内都市悬疑作品以周更为主，常见节奏是每周三到五章，集中在 21:00—01:00 发布。日更作品会在作品卡上标注“日更”，如《雾港来信》目前为隔日更新。</div>
+          </details>
+          <details class="faq">
+            <summary>灵异惊悚和民俗怪谈有什么区别？</summary>
+            <div class="faq-ans">灵异惊悚更重氛围与压迫感，线索常藏在环境细节里；民俗怪谈更重规则清晰度，通常有明确的禁忌条目与破局逻辑，如《河灯引》的“灯对应禁忌”设定。前者体验偏情绪，后者体验偏解谜。</div>
+          </details>
+          <details class="faq">
+            <summary>第一次接触午夜书城小说网，从哪部作品开始比较好？</summary>
+            <div class="faq-ans">如果偏好短篇，建议从《末班地铁之后》或《深夜档案馆：未编号卷宗》开始；如果偏好长线悬念，从《雾港来信》前五章试读，能较快判断是否合口味。</div>
+          </details>
+          <details class="faq">
+            <summary>深夜情感类作品和普通言情有什么区别？</summary>
+            <div class="faq-ans">深夜情感更强调城市孤独、通勤与独居状态，情感推进克制，结局未必圆满。普通言情更重关系主线与甜度，节奏也更快。两者可对照阅读，但预期不同。</div>
+          </details>
+          <details class="faq">
+            <summary>刑侦推理类作品的评判标准通常是什么？</summary>
+            <div class="faq-ans">主要看三点：证据链是否闭合、时间线是否自洽、人物行为是否符合职业逻辑。像《夜行调查组》会明确交代现场痕迹与笔录，读者可以自行推理。</div>
+          </details>
+          <details class="faq">
+            <summary>未完结合集和连载作品，追更时怎么取舍？</summary>
+            <div class="faq-ans">看更新频率与主线占比。周更三章以上、主线占比高的作品适合持续追更；单元剧结构的作品即使断更也不影响已读部分，风险更低。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section" id="comments" aria-labelledby="cm-title">
+        <div class="sec-head">
+          <h2 id="cm-title">读者评论</h2>
+          <span class="more">16 条</span>
+        </div>
+        <div class="comment-grid">
+          <div class="comment"><div class="who"><span class="avatar" style="background:#7c5cff">林</span><span class="nick">林间夜航</span><span class="stamp">2 小时前</span></div><p>《雾港来信》第 23 章那封信的时间戳对不上，作者前面埋的伏笔终于开始收了。</p><span class="cbook">雾港来信</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3fb6a8">陈</span><span class="nick">陈默的夜</span><span class="stamp">3 小时前</span></div><p>守夜日志倒着写那一段被吓到了，但回头翻第 12 章发现早有提示，服气。</p><span class="cbook">第七码头的守夜人</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#e8b86d">周</span><span class="nick">周末不睡</span><span class="stamp">4 小时前</span></div><p>《夜行调查组》取证细节挺扎实，就是有时专业词多，需要慢点读。</p><span class="cbook">夜行调查组</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#e05d5d">小</span><span class="nick">小满睡不着</span><span class="stamp">5 小时前</span></div><p>《末班地铁之后》最后一篇看得发愣，文字很克制，情绪全压在结尾。</p><span class="cbook">末班地铁之后</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#5c7cff">阿</span><span class="nick">阿七的旧书店</span><span class="stamp">6 小时前</span></div><p>《河灯引》的禁忌设定清楚，破局讲逻辑，这点比很多同类作品强。</p><span class="cbook">河灯引</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#9c7dff">夜</span><span class="nick">夜巡的猫</span><span class="stamp">7 小时前</span></div><p>旧城区 17 号换视角的写法有意思，但第 20 章前后节奏有点慢，我跳了两章。</p><span class="cbook">旧城区 17 号</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3fb6a8">档</span><span class="nick">档案馆常客</span><span class="stamp">8 小时前</span></div><p>未编号卷宗那种冷静叙述反而更渗人，适合一个人在家看。</p><span class="cbook">深夜档案馆：未编号卷宗</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#e8b86d">路</span><span class="nick">路灯下的人</span><span class="stamp">9 小时前</span></div><p>《最后一盏路灯》设定干净，公路叙事那段写得爽快，周末一口气读完。</p><span class="cbook">最后一盏路灯</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#7c5cff">周</span><span class="nick">周三失眠</span><span class="stamp">10 小时前</span></div><p>想找短篇夜读，站里的分类挺准，就是希望多点已完结的。</p><span class="cbook">分类浏览</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#e05d5d">北</span><span class="nick">北纬三十度</span><span class="stamp">11 小时前</span></div><p>不太喜欢《河灯引》后期加入的支线，感觉冲淡了主线的紧张感。</p><span class="cbook">河灯引</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#5c7cff">深</span><span class="nick">深水区读者</span><span class="stamp">12 小时前</span></div><p>《雾港来信》双线叙事切换自然，就是更新有点慢，等得着急。</p><span class="cbook">雾港来信</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#9c7dff">卡</span><span class="nick">卡夫卡的夜晚</span><span class="stamp">13 小时前</span></div><p>刑侦推理那几部取证流程写得细，看得出作者做过功课。</p><span class="cbook">夜行调查组</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3fb6a8">灯</span><span class="nick">灯下抄书</span><span class="stamp">14 小时前</span></div><p>《第七码头的守夜人》单元故事质量有起伏，第 30 章往后明显更稳。</p><span class="cbook">第七码头的守夜人</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#e8b86d">夜</span><span class="nick">夜行列车</span><span class="stamp">15 小时前</span></div><p>末班地铁那本我看完又回头读了第二遍，通勤路上读很有代入感。</p><span class="cbook">末班地铁之后</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#7c5cff">一</span><span class="nick">一只夜猫</span><span class="stamp">16 小时前</span></div><p>希望站里能标注清楚哪些是单元剧、哪些是主线连载，选书会更快。</p><span class="cbook">分类浏览</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#e05d5d">长</span><span class="nick">长夜漫读</span><span class="stamp">17 小时前</span></div><p>《最后一盏路灯》的世界观设定很吸引人，就是结尾稍显仓促。</p><span class="cbook">最后一盏路灯</span></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section" id="news" aria-labelledby="news-title">
+        <div class="sec-head">
+          <h2 id="news-title">相关资讯</h2>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-wugang01/600/400" width="600" height="400" loading="lazy" alt="雾港来信第二季连载公告配图：雨夜港口">
+            <div class="n-body">
+              <h4>《雾港来信》第二季确认连载，主线转向邮局内部</h4>
+              <div class="n-meta">2026-11-26 · 连载动态</div>
+              <p class="n-sum">作者在更新末尾说明第二季将补完邮局人员背景，第一季未解释的三封信会在新季收束。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-minxu02/600/400" width="600" height="400" loading="lazy" alt="民俗怪谈专区扩展公告配图：河灯与夜色">
+            <div class="n-body">
+              <h4>民俗怪谈专区扩展至 12 个子类，新增「地方禁忌」标签</h4>
+              <div class="n-meta">2026-11-24 · 分类调整</div>
+              <p class="n-sum">新标签用于区分以地方规矩为核心的作品，首批纳入《河灯引》《夜巡人档案》等 37 部。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-ditie03/600/400" width="600" height="400" loading="lazy" alt="末班地铁之后番外上线配图：站台灯光">
+            <div class="n-body">
+              <h4>《末班地铁之后》番外篇上线，补写换乘通道视角</h4>
+              <div class="n-meta">2026-11-22 · 新章上线</div>
+              <p class="n-sum">番外约 6,000 字，围绕正篇中未展开的换乘通道事件，采用第二人称叙述。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-xuanyi04/600/400" width="600" height="400" loading="lazy" alt="都市悬疑周更节奏调查配图：夜间城市">
+            <div class="n-body">
+              <h4>都市悬疑类周更节奏调查：三章以上作品追读完成率更高</h4>
+              <div class="n-meta">2026-11-20 · 类型趋势</div>
+              <p class="n-sum">站内统计显示，标称“周更三章以上”的悬疑作品追读完成率明显高于不定期更新作品。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-dangan05/600/400" width="600" height="400" loading="lazy" alt="深夜档案馆卷宗解封配图：档案架">
+            <div class="n-body">
+              <h4>《深夜档案馆：未编号卷宗》第 18 卷解封，附记录说明</h4>
+              <div class="n-meta">2026-11-18 · 新章上线</div>
+              <p class="n-sum">本卷以录音抄录为主，作者同步发布一份“记录说明”，解释档案体写作的来源与取舍。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-dushu06/600/400" width="600" height="400" loading="lazy" alt="冬夜悬疑特辑书单配图：冬夜窗景">
+            <div class="n-body">
+              <h4>「冬夜悬疑特辑」书单发布，收录 10 部氛围向作品</h4>
+              <div class="n-meta">2026-11-15 · 书单更新</div>
+              <p class="n-sum">书单按悬念强度排序，包含《第七码头的守夜人》《旧城区 17 号》等，附每部前五章试读提示。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section" id="related" aria-labelledby="rel-title">
+        <div class="sec-head">
+          <h2 id="rel-title">相关推荐 · 延伸方向</h2>
+        </div>
+        <div class="tag-index">
+          <a href="#featured">双线叙事悬疑</a>
+          <a href="#featured">夜班题材怪谈</a>
+          <a href="#featured">档案馆单元剧</a>
+          <a href="#featured">城市孤独短篇</a>
+          <a href="#featured">物证链推理</a>
+          <a href="#featured">地方禁忌考据</a>
+          <a href="#featured">老楼邻里群像</a>
+          <a href="#featured">末日公路叙事</a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：热门榜单 -->
+      <section class="section" id="ranking" aria-labelledby="rank-title">
+        <div class="sec-head">
+          <h2 id="rank-title">本周热度榜</h2>
+          <span class="more">按近 7 日阅读与收藏</span>
+        </div>
+        <div class="rank-list">
+          <div class="rank-row"><span class="rn">1</span><span class="rt">雾港来信</span><span class="rv">9,240</span></div>
+          <div class="rank-row"><span class="rn">2</span><span class="rt">第七码头的守夜人</span><span class="rv">8,770</span></div>
+          <div class="rank-row"><span class="rn">3</span><span class="rt">夜行调查组</span><span class="rv">8,120</span></div>
+          <div class="rank-row"><span class="rn">4</span><span class="rt">河灯引</span><span class="rv">7,650</span></div>
+          <div class="rank-row"><span class="rn">5</span><span class="rt">旧城区 17 号</span><span class="rv">7,310</span></div>
+          <div class="rank-row"><span class="rn">6</span><span class="rt">最后一盏路灯</span><span class="rv">6,980</span></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右栏 -->
+    <aside class="side-right" aria-label="辅助信息">
+      <div class="panel">
+        <div class="panel-title">夜读热搜</div>
+        <div class="hot-list">
+          <a href="#featured"><span class="n">1</span>雾港来信</a>
+          <a href="#featured"><span class="n">2</span>第七码头的守夜人</a>
+          <a href="#featured"><span class="n">3</span>夜行调查组</a>
+          <a href="#featured"><span class="n">4</span>河灯引</a>
+          <a href="#featured"><span class="n">5</span>末班地铁之后</a>
+          <a href="#featured"><span class="n">6</span>旧城区 17 号</a>
+          <a href="#featured"><span class="n">7</span>深夜档案馆</a>
+          <a href="#featured"><span class="n">8</span>最后一盏路灯</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">更新动态</div>
+        <div class="timeline">
+          <div class="tl-item"><div class="t-date">11-29 21:40</div><div class="t-txt">《雾港来信》第 23 章上线</div></div>
+          <div class="tl-item"><div class="t-date">11-29 22:15</div><div class="t-txt">守夜人日志出现倒写记录</div></div>
+          <div class="tl-item"><div class="t-date">11-29 23:02</div><div class="t-txt">《夜行调查组》物证链补全</div></div>
+          <div class="tl-item"><div class="t-date">11-28 00:12</div><div class="t-txt">旧城区 17 号切换视角</div></div>
+          <div class="tl-item"><div class="t-date">11-27 20:30</div><div class="t-txt">「冬夜悬疑特辑」书单更新</div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="quote-card">
+          <b>编读手记</b>
+          夜读最怕的不是吓人，是读到一半断了。所以我们优先收录更新稳定的连载，并为每部作品标注主线占比与更新频率。
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- ============ 页尾 ============ -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div class="fb-logo">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13Z" fill="#c9a7ff"/>
+            <path d="M13 4h5.5C19.3 4 20 4.7 20 5.5v13c0 .8-.7 1.5-1.5 1.5H13V4Z" fill="#7c5cff" opacity=".85"/>
+          </svg>
+        </span>
+        <span class="brand-text"><span class="cn">午夜书城小说网</span></span>
+      </div>
+      <p>专注都市悬疑、灵异惊悚与深夜情感题材的中文小说阅读站。以类型清晰、更新稳定、书单可查为核心，服务习惯夜间阅读的读者。</p>
+    </div>
+    <div class="foot-col">
+      <h5>书库</h5>
+      <a href="#featured">精选书单</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类浏览</a>
+      <a href="#ranking">热度榜</a>
+    </div>
+    <div class="foot-col">
+      <h5>发现</h5>
+      <a href="#deep">类型解析</a>
+      <a href="#guide">阅读路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#related">延伸推荐</a>
+    </div>
+    <div class="foot-col">
+      <h5>社区</h5>
+      <a href="#comments">读者评论</a>
+      <a href="#news">相关资讯</a>
+      <a href="#overview">内容概览</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 午夜书城小说网 · 内容为示例条目与示意信息，仅用于阅读展示</span>
+    <span>作品热度、评分与更新时间为站内示例数据，非实时统计</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ---------- 搜索与筛选 ---------- */
+  var grid = document.getElementById('featuredGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.book-card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okText = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){ applyFilter(); }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === '') applyFilter();
+  });
+})();
+</script>
+</body>
+  </html>
